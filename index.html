@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AquaVibe — Modern aquatic center with indoor & outdoor pools, swim classes, and online ticket booking."
+    />
+    <title>AquaVibe | Swimming Pool & Aquatic Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Linked CSS: styles.css (same folder as index.html) -->
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+<!-- The head section is used to set up the website.
+ It links the CSS file for styling, shows the website title in the browser tab, makes the
+  website work well on all screen sizes, and loads a nice font from Google. 
+It also adds a short description for search engines.-->
+
+  <body>
+    <!-- HEADER -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#home" class="logo" aria-label="AquaVibe Home">
+          <span class="logo__icon" aria-hidden="true">&#9670;</span>
+          <span class="logo__text">AquaVibe</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="main-nav" aria-label="Main navigation">
+          <ul class="nav__list">
+            <li><a href="#home" class="nav__link">Home</a></li>
+            <li><a href="#gallery" class="nav__link">Gallery</a></li>
+            <li><a href="#facilities" class="nav__link">Facilities</a></li>
+            <li><a href="#booking" class="nav__link">Book Tickets</a></li>
+            <li><a href="#register" class="nav__link">Register</a></li>
+            <li><a href="#contact" class="nav__link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- Header: Shows the logo and navigation menu at the top of the website. -->
+
+<!-- Logo: Displays the AquaVibe name and takes the user back to the Home section when clicked. -->
+
+<!-- Navigation Toggle Button: Opens and closes the menu on mobile devices. -->
+
+<!-- Navigation Menu: Contains links to Home, Gallery, Facilities, Book Tickets, Register, and Contact sections. -->
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__overlay"></div>
+        <div class="hero__bg" role="img" aria-label="Modern swimming pool with clear blue water"></div>
+        <div class="container hero__content">
+          <p class="hero__eyebrow">Welcome to AquaVibe Aquatic Center</p>
+          <h1 class="hero__title" id="hero-title">Dive Into Crystal-Clear Waters</h1>
+          <p class="hero__tagline">
+            Premium pools, expert lifeguards, and unforgettable experiences for the whole family.
+          </p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn btn--primary">Book Now</a>
+            <a href="#booking" class="btn btn--outline">Buy Tickets</a>
+          </div>
+        </div>
+      </section>
+      <!-- Hero Section: The first section of the website that welcomes visitors. -->
+
+<!-- Background Image: Shows a beautiful swimming pool image to make the website attractive. -->
+
+<!-- Main Heading: Displays the main title of the website. -->
+
+<!-- Description: Gives a short introduction to the swimming pool and its services. -->
+
+<!-- Buttons: Allow users to book tickets or make a reservation quickly. -->
+
+      <!-- GALLERY -->
+      <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title" id="gallery-title">Our Pools &amp; Spaces</h2>
+            <p class="section__subtitle">
+              Explore our indoor, outdoor, and family-friendly aquatic environments.
+            </p>
+          </header>
+
+          <div class="gallery__grid">
+            <figure class="gallery__item">
+              <img
+                src="images.jpg"
+                alt="Indoor swimming pool with lane markers"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <figcaption>Indoor Pool</figcaption>
+            </figure>
+            <figure class="gallery__item">
+              <img
+            src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=800&q=80"  
+                alt="Outdoor swimming pool under sunny skies"
+                loading="lazy"
+                width="800"
+                height="600"
+                
+              />
+              <figcaption>Outdoor Pool</figcaption>
+            </figure>
+            <figure class="gallery__item">
+              <img
+                src="kidspool copy.jpg"
+                alt="Kids pool with shallow water"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <figcaption>Kids' Pool</figcaption>
+            </figure>
+            <figure class="gallery__item">
+              <img
+                src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=800&q=80"
+                alt="Olympic lap lanes for competitive swimming"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <figcaption>Lap Lanes</figcaption>
+            </figure>
+            <figure class="gallery__item">
+              <img
+                src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80"
+                alt="Poolside lounge with comfortable seating"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <figcaption>Poolside Lounge</figcaption>
+            </figure>
+            <figure class="gallery__item">
+              <img
+                src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80"
+                alt="Night-lit swimming pool with ambient lighting"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <figcaption>Night-Lit Pool</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <!-- Gallery Section: Shows pictures of the swimming pool and its different areas. -->
+
+<!-- Section Heading: Displays the title and a short description of the gallery. -->
+
+<!-- Gallery Grid: Organizes all images in a neat layout. -->
+
+<!-- Images: Show different pools and facilities with captions below each picture. -->
+
+      <!-- ABOUT / FACILITIES -->
+      <section class="section facilities" id="facilities" aria-labelledby="facilities-title">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title" id="facilities-title">About &amp; Facilities</h2>
+            <p class="section__subtitle">
+              Everything you need for a safe, comfortable, and refreshing swim.
+            </p>
+          </header>
+
+          <div class="facilities__grid">
+            <article class="card">
+              <h3 class="card__title">Opening Hours</h3>
+              <table class="hours-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Mon – Fri</th>
+                    <td>6:00 AM – 9:00 PM</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Saturday</th>
+                    <td>7:00 AM – 8:00 PM</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Sunday</th>
+                    <td>7:00 AM – 8:00 PM</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Holidays</th>
+                    <td>8:00 AM – 6:00 PM</td>
+                  </tr>
+                </tbody>
+              </table>
+            </article>
+<!--
+This is the Facilities section of the website.
+ It gives information about the swimming pool and its services.
+  It also shows the opening hours for weekdays, weekends, and holidays in a table.
+   This helps visitors know the pool timings and plan their visit easily.
+-->
+            <article class="card">
+              <h3 class="card__title">Amenities</h3>
+              <ul class="amenities-list">
+                <li>
+                  <span class="amenity-icon" aria-hidden="true">&#128274;</span>
+                  Secure Lockers
+                </li>
+                <li>
+                  <span class="amenity-icon" aria-hidden="true">&#128703;</span>
+                  Modern Showers
+                </li>
+                <li>
+                  <span class="amenity-icon" aria-hidden="true">&#9749;</span>
+                  Poolside Café
+                </li>
+                <li>
+                  <span class="amenity-icon" aria-hidden="true">&#127946;</span>
+                  Certified Lifeguards
+                </li>
+                <li>
+                  <span class="amenity-icon" aria-hidden="true">&#127939;</span>
+                  Towel Service
+                </li>
+                <li>
+                  <span class="amenity-icon" aria-hidden="true">&#9855;</span>
+                  Accessible Entry
+                </li>
+              </ul>
+            </article>
+
+            <article class="card card--highlight">
+              <h3 class="card__title">Pricing Tiers</h3>
+              <div class="pricing-tiers">
+                <div class="pricing-tier">
+                  <h4>Single Visit</h4>
+                  <p class="pricing-tier__price">Rs:350 <span>adult</span></p>
+                  <p class="pricing-tier__price">Rs:250 <span>child</span></p>
+                  <p class="pricing-tier__desc">One-time pool entry, all zones included.</p>
+                </div>
+                <div class="pricing-tier">
+                  <h4>Day Pass</h4>
+                  <p class="pricing-tier__price">Rs:500 <span>adult</span></p>
+                  <p class="pricing-tier__price">Rs:400 <span>child</span></p>
+                  <p class="pricing-tier__desc">Unlimited re-entry for the entire day.</p>
+                </div>
+                <div class="pricing-tier">
+                  <h4>Season Pass</h4>
+                  <p class="pricing-tier__price">Rs:3000 <span>adult</span></p>
+                  <p class="pricing-tier__price">Rs:2500 <span>child</span></p>
+                  <p class="pricing-tier__desc">Full-season access + class discounts.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!--
+This card shows the ticket prices for different plans. Visitors can choose a 
+single visit, a day pass, or a season pass based on their needs and budget.
+-->
+
+      <!-- TICKET BOOKING -->
+      <section class="section booking" id="booking" aria-labelledby="booking-title">
+        <div class="container">
+          <header class="section__header section__header--light">
+            <h2 class="section__title" id="booking-title">Ticket Booking</h2>
+            <p class="section__subtitle">
+              Reserve your visit online — pricing updates automatically.
+            </p>
+          </header>
+
+          <form class="form form--booking" id="booking-form" novalidate>
+            <div class="form__grid">
+              <div class="form__group">
+                <label for="booking-name">Name</label>
+                <input
+                  type="text"
+                  id="booking-name"
+                  name="name"
+                  placeholder="Your full name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form__group">
+                <label for="booking-email">Email</label>
+                <input
+                  type="email"
+                  id="booking-email"
+                  name="email"
+                  placeholder="you@email.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form__group">
+                <label for="booking-phone">Phone</label>
+                <input
+                  type="tel"
+                  id="booking-phone"
+                  name="phone"
+                  placeholder="+1 (555) 000-0000"
+                  required
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="form__group">
+                <label for="booking-date">Date</label>
+                <input type="date" id="booking-date" name="date" required />
+              </div>
+
+              <div class="form__group">
+                <label for="booking-time">Time Slot</label>
+                <select id="booking-time" name="time-slot" required>
+                  <option value="">Select a time</option>
+                  <option value="06:00">6:00 AM – 8:00 AM</option>
+                  <option value="08:00">8:00 AM – 10:00 AM</option>
+                  <option value="10:00">10:00 AM – 12:00 PM</option>
+                  <option value="12:00">12:00 PM – 2:00 PM</option>
+                  <option value="14:00">2:00 PM – 4:00 PM</option>
+                  <option value="16:00">4:00 PM – 6:00 PM</option>
+                  <option value="18:00">6:00 PM – 8:00 PM</option>
+                </select>
+              </div>
+
+              <div class="form__group">
+                <label for="ticket-type">Ticket Type</label>
+                <select id="ticket-type" name="ticket-type" required>
+                  <option value="single">Single Entry</option>
+                  <option value="day-pass">Day Pass</option>
+                </select>
+              </div>
+
+              <div class="form__group">
+                <label for="adult-tickets">Adult Tickets</label>
+                <input
+                  type="number"
+                  id="adult-tickets"
+                  name="adult-tickets"
+                  min="0"
+                  max="20"
+                  value="1"
+                  required
+                />
+              </div>
+
+              <div class="form__group">
+                <label for="child-tickets">Child Tickets</label>
+                <input
+                  type="number"
+                  id="child-tickets"
+                  name="child-tickets"
+                  min="0"
+                  max="20"
+                  value="0"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form__total" aria-live="polite">
+              <span>Total Price</span>
+              <strong id="total-price">Rs:350.00</strong>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Submit Booking</button>
+            <p class="form__message" id="booking-message" role="status" hidden></p>
+          </form>
+        </div>
+      </section>
+      <!--
+This section is used to book swimming pool tickets online.
+ Visitors enter their personal information, choose the date, time, ticket type,
+  and the number of tickets.
+  The total price is shown automatically. After filling out the form, users can click the 
+  "Submit Booking" button to complete their booking.
+-->
+
+      <!-- REGISTRATION -->
+      <section class="section register" id="register" aria-labelledby="register-title">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title" id="register-title">Membership &amp; Swim Class Registration</h2>
+            <p class="section__subtitle">
+              Join AquaVibe for memberships, swim lessons, and exclusive member benefits.
+            </p>
+          </header>
+
+          <form class="form form--register" id="register-form" novalidate>
+            <div class="form__grid">
+              <div class="form__group form__group--full">
+                <label for="reg-fullname">Full Name</label>
+                <input
+                  type="text"
+                  id="reg-fullname"
+                  name="fullname"
+                  placeholder="Enter your full name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form__group">
+                <label for="reg-dob">Date of Birth</label>
+                <input type="date" id="reg-dob" name="dob" required />
+              </div>
+
+              <div class="form__group">
+                <label for="reg-email">Email</label>
+                <input
+                  type="email"
+                  id="reg-email"
+                  name="email"
+                  placeholder="you@email.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form__group">
+                <label for="reg-phone">Phone</label>
+                <input
+                  type="tel"
+                  id="reg-phone"
+                  name="phone"
+                  placeholder="+1 (555) 000-0000"
+                  required
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="form__group form__group--full">
+                <label for="reg-address">Address</label>
+                <input
+                  type="text"
+                  id="reg-address"
+                  name="address"
+                  placeholder="Street, City, State, ZIP"
+                  required
+                  autocomplete="street-address"
+                />
+              </div>
+
+              <div class="form__group">
+                <label for="membership-type">Membership Type</label>
+                <select id="membership-type" name="membership-type" required>
+                  <option value="">Select membership</option>
+                  <option value="monthly">Monthly — $120/mo</option>
+                  <option value="annual">Annual — $999/yr</option>
+                </select>
+              </div>
+
+              <div class="form__group">
+                <label for="swim-level">Swimming Level</label>
+                <select id="swim-level" name="swim-level" required>
+                  <option value="">Select level</option>
+                  <option value="beginner">Beginner</option>
+                  <option value="intermediate">Intermediate</option>
+                  <option value="advanced">Advanced</option>
+                </select>
+              </div>
+
+              <div class="form__group form__group--full">
+                <label for="emergency-contact">Emergency Contact</label>
+                <input
+                  type="text"
+                  id="emergency-contact"
+                  name="emergency-contact"
+                  placeholder="Name &amp; phone number"
+                  required
+                />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Submit Registration</button>
+            <p class="form__message" id="register-message" role="status" hidden></p>
+          </form>
+        </div>
+      </section>
+      <!--
+This section is used for membership and swim class registration.
+ Visitors enter their name, date of birth, email, phone number, address, membership type, 
+ swimming level, and emergency contact. After filling in the form, they click the
+  "Submit Registration" button to register.
+-->
+
+      <!-- CONTACT -->
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <header class="section__header section__header--light">
+            <h2 class="section__title" id="contact-title">Contact Us</h2>
+            <p class="section__subtitle">We are here to help — reach out anytime.</p>
+          </header>
+
+          <div class="contact__grid">
+            <address class="contact__info">
+              <div class="contact__item">
+                <h3>Address</h3>
+                <p>123 Aqua Boulevard<br />Dstrict: Sheikhupura<br />Pakistan</p>
+              </div>
+              <div class="contact__item">
+                <h3>Phone</h3>
+                <p><a href="tel:+92 317 4358014">+92 317 4358014</a></p>
+              </div>
+              <div class="contact__item">
+                <h3>Email</h3>
+                <p><a href="mailto:info@aquavibe.com">info@aquavibe.com</a></p>
+              </div>
+              <div class="contact__item">
+                <h3>Follow Us</h3>
+                <nav class="social-links" aria-label="Social media">
+                  <a href="#" class="social-links__item" aria-label="Facebook">Facebook</a>
+                  <a href="#" class="social-links__item" aria-label="Instagram">Instagram</a>
+                  <a href="#" class="social-links__item" aria-label="Twitter">Twitter</a>
+                  <a href="#" class="social-links__item" aria-label="YouTube">YouTube</a>
+                </nav>
+              </div>
+            </address>
+
+            <figure class="contact__map">
+              <iframe
+                title="AquaVibe location on Google Maps"
+                src="https://maps.google.com/maps?q=swimming+pool&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+<!--
+This section helps visitors contact AquaVibe.
+ It shows the address, phone number, email, and social media links. It also displays a Google Map
+  so visitors can easily find the swimming pool.
+-->
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="logo logo--footer">
+            <span class="logo__icon" aria-hidden="true">&#9670;</span>
+            <span class="logo__text">AquaVibe</span>
+          </a>
+          <p>Your modern aquatic center for fitness, family fun, and relaxation.</p>
+        </div>
+
+        <nav class="footer__links" aria-label="Footer quick links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#booking">Book Tickets</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__hours">
+          <h3>Opening Hours</h3>
+          <ul>
+            <li>Mon – Fri: 6:00 AM – 9:00 PM</li>
+            <li>Saturday: 7:00 AM – 8:00 PM</li>
+            <li>Sunday: 7:00 AM – 8:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="container">
+          <p>&copy; <span id="year"></span> AquaVibe Aquatic Center. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+<!--
+This is the footer of the website. It contains the AquaVibe logo,
+ a short message, quick links, and the opening hours. It also shows the copyright information
+  and the current year at the bottom of the page.
+-->
+    <!-- Linked JavaScript: script.js (same folder as index.html) -->
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+                                                                                
